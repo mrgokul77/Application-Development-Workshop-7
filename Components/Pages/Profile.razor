@@ -1,0 +1,17 @@
+@page "/profile"
+
+@code {
+    string photoPath = "https://www.azdps.gov/sites/default/files/styles/portrait_style/public/2021-12/avatar_0_18_24_8.jpg?itok=5dSO6Dh9";
+    string studentName = "Jane Smith";
+    string courseName = "MAUI Application Development";
+    string batchYear = "2025";
+}
+
+<div style="text-align:center">
+    <img src="@photoPath" width="200" style="border-radius:10px;" />
+
+    <h2>@studentName</h2>
+
+    <p><strong>Course:</strong> @courseName</p>
+    <p><strong>Batch Year:</strong> @batchYear</p>
+</div>
